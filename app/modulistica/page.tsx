@@ -20,6 +20,10 @@ const sections: Section[] = [
                 text: "Calendario scolastico 2026-2027",
                 url: "/documents/calendars/calendario-scolastico-2026-2027.pdf",
             },
+            {
+                text: "Feste e momenti di incontro per le famiglie 2026-2027",
+                url: "/documents/calendars/feste-2026-2027.pdf",
+            },
         ],
     },
     {
